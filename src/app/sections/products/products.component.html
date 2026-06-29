@@ -1,0 +1,19 @@
+<section class="products">
+
+      <div class="product" *ngFor="let p of products" #cards>
+        
+        <div class="image-wrapper">
+          <img class="img1" [src]="p.img1" />
+          <img class="img2" [src]="p.img2" />
+          
+          <div class="actions">
+            <button>Add to Cart</button>
+          </div>
+        </div>
+
+        <h4>{{p.name}}</h4>
+        <p>{{p.price}}</p>
+
+      </div>
+
+    </section>

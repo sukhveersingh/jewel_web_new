@@ -1,0 +1,11 @@
+  <section class="categories">
+      
+      <div class="category" *ngFor="let item of categories" #cards>
+        <img [src]="item.img" />
+        
+        <div class="overlay">
+          <h3>{{item.name}}</h3>
+        </div>
+      </div>
+
+    </section>
